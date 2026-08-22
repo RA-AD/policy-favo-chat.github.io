@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy & Developer Rights – favo chat - FAVO CHAT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #f9fafc;
+      font-family: 'Cairo', 'Segoe UI', sans-serif;
+      padding: 2rem 1rem;
+      color: #1e1e2a;
+      display: flex;
+      justify-content: center;
+    }
+
+    .page {
+      max-width: 820px;
+      width: 100%;
+      background-color: #ffffff;
+      border-radius: 32px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.04), 0 8px 16px rgba(0, 0, 0, 0.02);
+      padding: 2.2rem 2.5rem;
+    }
+
+    @media (max-width: 600px) {
+      .page {
+        padding: 1.5rem 1.2rem;
+      }
+    }
+
+    /* headings & text */
+    .title-large {
+      font-size: 1.7rem;
+      font-weight: 800;
+      line-height: 1.5;
+      color: #0b0b1a;
+    }
+
+    .title-large span {
+      color: #d32f2f;
+    }
+
+    .section-title {
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: #0b0b1a;
+      margin-top: 1.8rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .section-title i {
+      color: #d32f2f;
+      font-style: normal;
+    }
+
+    .sub-title {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: #1a1a2e;
+      margin-top: 1.2rem;
+      margin-bottom: 0.2rem;
+    }
+
+    .body-text {
+      font-size: 1rem;
+      line-height: 1.8;
+      color: #3d3d4a;
+      margin-bottom: 0.4rem;
+    }
+
+    .body-text strong {
+      color: #d32f2f;
+      font-weight: 700;
+    }
+
+    .grey-muted {
+      color: #6b6b7a;
+      font-size: 0.95rem;
+    }
+
+    .divider {
+      border: none;
+      border-top: 1.5px solid #e9e9f0;
+      margin: 1.8rem 0 1.5rem 0;
+    }
+
+    .email-link {
+      color: #d32f2f;
+      font-weight: 600;
+      text-decoration: none;
+      border-bottom: 1.5px dashed rgba(211, 47, 47, 0.25);
+      transition: 0.15s;
+    }
+
+    .email-link:hover {
+      border-bottom-color: #d32f2f;
+      color: #b71c1c;
+    }
+
+    .flex-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 0.25rem 0.5rem;
+      margin-top: 0.2rem;
+    }
+
+    .footer-thanks {
+      background: #f5f6fc;
+      border-radius: 18px;
+      padding: 1.2rem 1.8rem;
+      margin-top: 1.8rem;
+      border-right: 4px solid #d32f2f;
+    }
+
+    .footer-thanks .body-text {
+      margin-bottom: 0.1rem;
+    }
+
+    .dev-section {
+      margin-top: 2.8rem;
+      border-top: 2px solid #eef0f5;
+      padding-top: 1.8rem;
+    }
+
+    .dev-highlight {
+      background: #fafafa;
+      padding: 0.8rem 1.5rem;
+      border-radius: 18px;
+      border-right: 4px solid #0b0b1a;
+    }
+
+    .rich-highlight {
+      font-weight: 700;
+      color: #d32f2f;
+    }
+
+    .rich-highlight2 {
+      font-weight: 700;
+      color: #000000;
+    }
+
+    hr {
+      border: none;
+      border-top: 1.5px solid #e0e2ea;
+      margin: 1.2rem 0;
+    }
+
+    /* developer badge & button */
+    .dev-badge {
+      display: inline-block;
+      background: #1e1e2a;
+      color: white;
+      padding: 0.3rem 1.2rem;
+      border-radius: 40px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      letter-spacing: 0.3px;
+      margin: 0.5rem 0 0.2rem 0;
+    }
+
+    .dev-badge span {
+      color: #ffb3b3;
+    }
+
+    .btn-github {
+      display: inline-block;
+      background: #0b0b1a;
+      color: white;
+      font-weight: 700;
+      padding: 0.7rem 2.2rem;
+      border-radius: 60px;
+      text-decoration: none;
+      font-size: 1rem;
+      transition: 0.2s;
+      border: 1px solid #2a2a3e;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.02);
+      margin-top: 1rem;
+    }
+
+    .btn-github:hover {
+      background: #d32f2f;
+      border-color: #d32f2f;
+      color: white;
+      box-shadow: 0 8px 16px rgba(211, 47, 47, 0.15);
+      transform: scale(1.01);
+    }
+
+    .btn-github i {
+      margin-left: 0.5rem;
+    }
+
+    .center-btn {
+      display: flex;
+      justify-content: flex-start;
+      margin: 0.8rem 0 0.2rem 0;
+    }
+
+    .inline-code {
+      background: #f0f0f5;
+      padding: 0.1rem 0.6rem;
+      border-radius: 30px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: #1e1e2a;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page">
+
+    <!-- ========== PRIVACY POLICY (English) ========== -->
+    <div>
+      <div class="title-large">
+        Privacy Policy of the Application – <span>[FAVO CHAT]</span>
+      </div>
+      <div class="grey-muted" style="margin-top: 0.3rem;">Last updated: 2026-8-20</div>
+      <!-- <hr class="divider"> -->
+      <div style="margin-top: 0.5rem;">
+        <span class="body-text">Welcome to the app </span><span class="rich-highlight">[FAVO CHAT]</span><span
+          class="body-text">. We respect your privacy and are committed to protecting your personal data. This Privacy
+          Policy explains how we collect, use, and protect the information we obtain when you use our application. By
+          using the application, you agree to the practices described in this Privacy Policy.</span>
+      </div>
+
+      <!-- 1- Information we collect -->
+      <div class="section-title">1. Information We Collect</div>
+      <div class="body-text">We collect information to provide and improve our services, and it falls into two
+        categories:</div>
+
+      <div class="sub-title">A. Information you provide directly:</div>
+      <div class="body-text" style="padding-left: 15px"><span class="rich-highlight2">● Account data:</span> username,
+        email address, password
+        (stored in encrypted form and cannot be read), and profile picture.</div>
+
+      <div class="sub-title">B. Information automatically collected from your device:</div>
+      <div class="body-text">To ensure the security of the platform and prevent fraud, we collect the following
+        technical data immediately upon logging in:
+      </div>
+      <div class="body-text" style="padding-left: 15px"><span class="rich-highlight2">● Internet Protocol (IP) Address:
+        </span>To determine the
+        approximate geographic location and prevent access from restricted areas or IPs known for breaches.</div>
+      <div class="body-text" style="padding-left: 15px"><span class="rich-highlight2">● Unique device identifier
+          (Android ID): </span>To link the
+        device to the user's account, which serves as the basis for implementing the "device ban" policy to prevent
+        banned users from creating new accounts.</div>
+      <div class="body-text" style="padding-left: 15px"><span class="rich-highlight2">● Device Model: </span>To improve
+        the application's
+        compatibility with different devices and fix technical issues.</div>
+      <div class="body-text" style="padding-left: 15px"><span class="rich-highlight2">● Device Manufacturer: </span>For
+        analytical purposes and
+        performance improvement.</div>
+      <div class="sub-title">C. Financial transaction information</div>
+      <div class="body-text" style="padding-left: 15px">● Records of virtual currency purchases (whether through the
+        store or agents), transaction
+        serial number, quantity, and date.</div>
+      <hr class="divider">
+      <!--  -->
+
+      <div class="section-title" style="margin-top: 2rem;">2. How we use your information</div>
+      <div class="body-text">We use the collected information for the following purposes:</div>
+      <div class="body-text" style="padding-left: 15px"><span class="rich-highlight2">● Providing the core service:
+        </span>Operating voice chat
+        rooms and sending/receiving voice messages.</div>
+      <div class="body-text" style="padding-left: 15px"><span class="rich-highlight2">● Security and fraud prevention:
+        </span>Applying various
+        blocking systems (detailed in Section 5), and protecting users from bots and fake accounts.</div>
+      <div class="body-text" style="padding-left: 15px"><span class="rich-highlight2">● Technical improvements:
+        </span>Analyzing device data to fix
+        bugs and improve application performance.</div>
+      <div class="body-text" style="padding-left: 15px"><span class="rich-highlight2">● Technical support:
+        </span>Communicating with you to resolve
+        the issues you encounter.</div>
+      <hr class="divider">
+      <!--  -->
+
+      <div class="section-title" style="margin-top: 2rem;">3. Sharing information with third parties</div>
+      <div class="body-text">We do not sell your data to third parties. However, in order for the application to
+        function properly, we rely on trusted and licensed external services, which have their own privacy policies:
+      </div>
+      <div class="body-text" style="padding-left: 15px"><span class="rich-highlight2">● Agora Labs, Inc. (for audio
+          streaming):</span></div>
+      <div class="body-text" style="padding-left: 30px;"><span class="rich-highlight2">○ What does it offer?
+        </span>Real-time audio streaming
+        service
+        in rooms.</div>
+      <div class="body-text" style="padding-left: 30px"><span class="rich-highlight2">○ What does it share? </span>When
+        you join a voice room, your
+        user ID (UID) and IP address are sent exclusively to Agora's servers for the purpose of routing audio packets.
+      </div>
+      <div class="body-text" style="padding-left: 30px">
+        <span class="rich-highlight2">○ Privacy Policy: </span>
+        <a href="https://www.agora.io/en/privacy-policy/"
+          style="color: #6C8EBF; text-decoration: none; font-weight: 400;" target="_blank">
+          https://www.agora.io/en/privacy-policy/
+        </a>
+      </div>
+      <div class="body-text" style="padding-left: 15px"><span class="rich-highlight2">● Google Firebase (for storage and
+          notifications):</span></div>
+      <div class="body-text" style="padding-left: 30px;"><span class="rich-highlight2">○ What does it offer?
+        </span>Storing user chats (Cloud Firestore) and sending push notifications (Cloud Messaging).</div>
+      <div class="body-text" style="padding-left: 30px"><span class="rich-highlight2">○ What does it share? </span>User
+        chats are stored and linked to your account. Your device's FCM (Firebase Cloud Messaging) token is sent to
+        deliver notifications.
+      </div>
+      <div class="body-text" style="padding-left: 30px">
+        <span class="rich-highlight2">○ Privacy Policy: </span>
+        <a href="https://policies.google.com/privacy" style="color: #6C8EBF; text-decoration: none; font-weight: 400;"
+          target="_blank">
+          https://policies.google.com/privacy
+        </a>
+      </div>
+      <div class="body-text" style="padding-left: 15px"><span class="rich-highlight2">Amazon S3 (for storing images and
+          files)</span></div>
+      <div class="body-text" style="padding-left: 30px;"><span class="rich-highlight2">○ What does it offer?
+        </span>Our application uses Amazon Simple Storage Service (Amazon S3), a cloud storage service provided by
+        Amazon Web Services (AWS), to store and manage images and files that you upload within the application.</div>
+      <div class="body-text" style="padding-left: 30px"><span class="rich-highlight2">○ What does it share? </span>The
+        images and files you choose to upload are stored on Amazon S3 secure servers and are linked to your account
+        within the application so you can access and manage them. The data shared may include the files themselves, as
+        well as the associated metadata such as file size, file type, and upload date.
+      </div>
+      <div class="body-text" style="padding-left: 30px">
+        <span class="rich-highlight2">○ Privacy Policy: </span>
+        <a href="https://aws.amazon.com/privacy/" style="color: #6C8EBF; text-decoration: none; font-weight: 400;"
+          target="_blank">
+          https://aws.amazon.com/privacy/
+        </a>
+      </div>
+      <hr class="divider">
+      <!--  -->
+
+      <div class="section-title" style="margin-top: 2rem;">4. Data Security</div>
+      <div class="body-text">We take strict technical security measures to protect your information:</div>
+      <div class="body-text" style="padding-left: 15px"><span class="rich-highlight2">● </span>All communications
+        between your application and our servers are encrypted using the HTTPS/TLS protocol.</div>
+      <div class="body-text" style="padding-left: 15px"><span class="rich-highlight2">● </span>Passwords are encrypted
+        using one-way hashing algorithms and cannot be retrieved.</div>
+      <div class="body-text" style="padding-left: 15px"><span class="rich-highlight2">● </span>Database access is
+        restricted, encrypted, and subject to strict permissions.</div>
+      <hr class="divider">
+      <!--  -->
+
+      <div class="section-title" style="margin-top: 2rem;">5. Permissions we request from your device</div>
+      <div class="body-text">We request certain permissions on your device to provide core services. You can manage
+        these permissions at any time through your device settings. Revoking any permission will disable the associated
+        functions without affecting the rest of the application.</div>
+      <div class="body-text" style="padding-left: 15px"><span class="rich-highlight2">● Notifications:</span></div>
+      <div class="body-text" style="padding-left: 30px"><span class="rich-highlight2">○ Purpose: </span>We request
+        permission to send you push notifications and alerts. This allows you to know about updates, new messages, and
+        important activities within the application even when you are not using it.</div>
+      <div class="body-text" style="padding-left: 30px"><span class="rich-highlight2">○ How it is used: </span>Your
+        device's notification token (FCM Token) is used to send these notifications via the Firebase Cloud Messaging
+        service.</div>
+      <div class="body-text" style="padding-left: 15px"><span class="rich-highlight2">● Microphone:</span></div>
+      <div class="body-text" style="padding-left: 30px"><span class="rich-highlight2">○ Purpose: </span>We request
+        permission to access the microphone to enable you to speak within voice rooms.</div>
+      <div class="body-text" style="padding-left: 30px"><span class="rich-highlight2">○ How it is used: </span>The
+        microphone is only used when you are using the voice features within the application. The microphone will not be
+        accessed, nor will any audio data be collected.</div>
+      <div class="body-text" style="padding-left: 15px"><span class="rich-highlight2">● Files and Storage:</span></div>
+      <div class="body-text" style="padding-left: 30px"><span class="rich-highlight2">○ Purpose: </span>We request
+        permission to access your device's files to enable you to select and change your profile picture. This allows
+        you to upload new images from your photo gallery.</div>
+      <div class="body-text" style="padding-left: 30px"><span class="rich-highlight2">○ How it is used: </span>Your
+        files are accessed only when you deliberately choose to upload a new profile picture. We do not scan or collect
+        any other files from your device.</div>
+      <hr class="divider">
+      <!--  -->
+
+      <!-- App permissions -->
+      <div class="section-title" style="margin-top: 2rem;">6. Blocking and Sanctions Policy</div>
+      <div class="body-text">To ensure a safe and comfortable environment for everyone, we apply a graduated blocking
+        system based on violations of the Terms of Use. When any block is imposed, your account is immediately frozen:
+      </div>
+      <div class="body-text" style="padding-left: 15px"><span class="rich-highlight2">● Account Ban: </span>Complete
+        closure of the account. You will not be able to log in or use any feature in the application. (Applied in cases
+        of financial fraud, severe abuse, or violation of laws.)</div>
+      <div class="body-text" style="padding-left: 15px"><span class="rich-highlight2">● Device Ban: </span>Using the
+        unique device identifier we have collected, any connection coming from that physical device will be refused,
+        even if you try to create a new account with a different email address.</div>
+      <div class="body-text" style="padding-left: 15px"><span class="rich-highlight2">● Room Ban: </span>You are allowed
+        to log in and use the application, but you will be prevented from joining voice chat rooms (either specific
+        rooms or all rooms). (Applied in cases of harassing users inside rooms.)</div>
+      <div class="body-text" style="padding-left: 15px"><span class="rich-highlight2">● Forced Logout: </span>Immediate
+        termination of your current session. You will be required to log in again. (Used as an initial warning measure,
+        or to update your account's security settings).</div>
+      <div class="body-text">Note: You may submit an appeal for the block via the technical support email, and we will
+        respond within 48 business hours.</div>
+      <hr class="divider">
+      <!--  -->
+
+      <div class="section-title" style="margin-top: 2rem;">7. Virtual Currency and Financial Refund Policy</div>
+      <div class="body-text"><span class="rich-highlight2">Nature of Currencies:</span></div>
+      <div class="body-text">The in-app coins are virtual currencies that have no real monetary value outside the
+        application, do not represent financial instruments or assets, and cannot be exchanged for real currencies
+        (forex) or withdrawn as cash.</div>
+      <div class="body-text"><span class="rich-highlight2">No-Refund Policy:</span></div>
+      <div class="body-text">Once the coins are received in your account and added to your balance, we do not offer
+        refunds for any reason, including but not limited to: changing your mind, not knowing how to use them, or your
+        account being banned due to violation of the Terms of Use.</div>
+      <div class="body-text"><span class="rich-highlight2">Legal Exceptions:</span></div>
+      <div class="body-text">The only possible refund is in very special cases, such as:</div>
+      <div class="body-text" style="padding-left: 15px"><span class="rich-highlight2">● Unauthorized purchases:
+        </span>If you prove that a purchase was made from your account by a minor child without your supervision, or as
+        a result of an actual breach of your account (requires providing evidence to Google or your bank).</div>
+      <div class="body-text" style="padding-left: 15px"><span class="rich-highlight2">● Technical failure on our side:
+        </span>If funds were deducted from you and the coins were not added to your balance due to a failure in our
+        servers (requires providing a screenshot of the transaction history).</div>
+      <div class="body-text"><span class="rich-highlight2">Purchases through agents:</span></div>
+      <div class="body-text"><span class="rich-highlight2">
+        </span>The application allows the sale of coins through agents approved by the management. Purchases through
+        agents are made outside the official payment gateways (such as Google Play), and therefore we do not guarantee
+        refunds of amounts paid to agents, but we are responsible for adding the coins to your account once the agent
+        confirms the transfer. In the event that you are defrauded by an agent, you must immediately notify the
+        management to take the necessary actions against the agent and block their device.</div>
+      <hr class="divider">
+      <!--  -->
+
+      <div class="section-title" style="margin-top: 2rem;">8. Children's Privacy</div>
+      <div class="body-text">The application is not directed at children under the age of 13 (or the legal age in your
+        country). We do not knowingly collect data from persons under this age. If we learn that we have collected data
+        from a child under the legal age, we will delete it immediately. If you are a parent or guardian and believe
+        that your child has provided us with data, please contact us immediately.</div>
+      <hr class="divider">
+      <!--  -->
+
+      <div class="section-title" style="margin-top: 2rem;">9. Data Retention</div>
+      <div class="body-text">We retain your data as long as your account is active or as needed to provide the services.
+        If you delete your account, we will permanently remove your personal data within 30 days, while retaining device
+        data (IP and Android ID) for a longer period (up to one year) to prevent banned users from returning.</div>
+      <hr class="divider">
+      <!--  -->
+
+      <div class="section-title" style="margin-top: 2rem;">10. Changes to the Privacy Policy</div>
+      <div class="body-text">We may update this policy from time to time. We will notify you of any material changes via
+        an in-app notice or via the registered email address. Your continued use of the application after the
+        modifications are posted constitutes your acceptance of the updated policy.</div>
+      <hr class="divider">
+      <!--  -->
+
+      <div class="section-title" style="margin-top: 2rem;">11. Contact Us</div>
+      <div class="body-text">If you have any questions about the Privacy Policy, or regarding ban issues, or for
+        financial inquiries, you can contact us via:</div>
+
+      <div class="body-text" style="padding-left: 30px">
+        <span class="rich-highlight2">● Email: </span>
+        <a href="mailto:favochat2@gmail.com" style="color: #6C8EBF; text-decoration: none; font-weight: 400;"
+          target="_blank">
+          favochat2@gmail.com
+        </a>
+      </div>
+
+      <!-- closing -->
+      <div class="footer-thanks" style="margin-top: 2.2rem;">
+        <div class="body-text">– Thank you for using <span class="rich-highlight">[FAVO CHAT]</span>. We hope you find
+          our services helpful and secure.</div>
+      </div>
+    </div>
+
+    <!-- ========== DEVELOPER RIGHTS (English) ========== -->
+    <div class="dev-section">
+      <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.2rem 0.4rem;">
+        <span class="body-text" style="font-weight: 700;">We are the development team of –</span>
+        <span class="rich-highlight" style="font-size: 1.3rem; font-weight: 800;">[FAVO CHAT]</span>
+      </div>
+      <div class="body-text" style="margin-top: 0.2rem;">We are committed to providing a safe and reliable experience
+        for all users. At the same time, we protect our rights as developers to ensure the app's continuity and
+        improvement. This section outlines our rights and the principles we follow in managing the app.</div>
+      <div class="grey-muted" style="margin-top: 0.3rem;">Last updated: June 20, 2026</div>
+      <hr class="divider">
+
+      <div class="sub-title">1- Intellectual Property Rights</div>
+      <div class="body-text">All intellectual property rights related to the app, including design, source code, sounds,
+        images, content, interfaces, and services, are owned by us. Copying, modifying, distributing, or exploiting any
+        part of the app without prior written permission is prohibited.</div>
+
+      <div class="sub-title">2- Updates and Development</div>
+      <div class="body-text">We reserve the right to release new updates or modifications to improve performance or add
+        new features. Some updates may require a review of privacy policies or terms of use.</div>
+
+      <div class="sub-title">3- Service Suspension</div>
+      <div class="body-text">In rare cases, we may permanently or temporarily suspend the app or some of its services
+        due to technical, legal, or quality improvement reasons. We will make every effort to notify users in advance in
+        such cases.</div>
+
+      <div class="sub-title">4- Data Protection</div>
+      <div class="body-text">While we are committed to protecting user data and privacy, we reserve the right to use
+        aggregated (non-personal) data for analytical purposes or to develop new services.</div>
+
+      <div class="sub-title">5- Compliance with Laws</div>
+      <div class="body-text">We comply with all local and international laws and regulations regarding data protection
+        and intellectual property rights.</div>
+
+      <div class="sub-title">6- Communication with Users</div>
+      <div class="body-text">We reserve the right to communicate with users via the app or email to send important
+        notices or service updates.</div>
+
+      <hr class="divider">
+
+      <div class="dev-highlight">
+        <div class="body-text" style="font-weight: 600;">– Thank you for your understanding and support. We always aim
+          to provide the best possible experience while safeguarding our rights as developers to ensure the app's
+          continuity and growth.</div>
+        <div class="body-text" style="margin-top: 0.4rem;">– If you need any adjustments or additions, feel free to let
+          me know.</div>
+        <div class="flex-row" style="margin-top: 0.2rem;">
+          <span class="body-text" style="font-weight: 600;">Email: </span>
+          <a href="mailto:favochat2@gmail.com" class="email-link">favochat2@gmail.com</a>
+        </div>
+      </div>
+
+      <!-- Developer credit + programming & development -->
+      <div style="margin-top: 1.8rem;">
+        <div class="dev-badge">
+          🧸 <span>Programming & Development</span> · Raad Mohammed
+        </div>
+        <div class="center-btn">
+          <a href="https://ra-ad.github.io" target="_blank" class="btn-github">
+            🔗 Visit our page
+          </a>
+        </div>
+        <div class="body-text" style="margin-top: 0.5rem; font-size: 0.9rem; color: #5f5f72;">
+          * Click the button to go to the official project page.
+        </div>
+      </div>
+
+      <div style="height: 1rem;"></div>
+    </div>
+
+    <!-- end -->
+  </div>
+</body>
+
+</html>
